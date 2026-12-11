@@ -12,17 +12,9 @@ I spent the first twelve years of my career at Toronto agencies including Sapien
 |---|---|
 | **[agent-evals](https://github.com/workingmodel/agent-evals)** | Unit tests for Claude Code agents. It runs golden tasks headless and saves full traces, then scores each run with rule checks and an LLM-judge rubric. A regression against the baseline fails the build. Includes prompt-injection canary tests. `pipx install wm-agent-evals` |
 | **[create-mcp-server](https://github.com/workingmodel/create-mcp-server)** | Scaffolds a typed, tested MCP server in under a minute. Three templates, stdio or SSE, and Zod-inferred tool definitions. `npx @workingmodel/create-mcp-server my-server` |
-| **[figma-vector-mcp](https://github.com/workingmodel/wm-figma-vector-mcp)** | An MCP server and Figma plugin that let Claude draw fully editable vectors on the Figma canvas. 58 tools, covering paths, gradients, boolean operations, auto layout, components and SVG/PNG export. |
+| **[figma-vector-mcp](https://github.com/workingmodel/figma-vector-mcp)** | An MCP server and Figma plugin that let Claude draw fully editable vectors on the Figma canvas. 58 tools, covering paths, gradients, boolean operations, auto layout, components and SVG/PNG export. |
+| **[mcp-migrate-0728](https://github.com/workingmodel/wm-mcp-migrate-0728)** | Checks a deployed MCP server against the 2026-07-28 spec: a live wire probe plus an SDK-aware static scan, with a fix for every finding. `npx @workingmodel/mcp-migrate-0728` |
 | **[llms-file-generator](https://github.com/workingmodel/wm-wp-plugin-llms-file-generator)** | A WordPress plugin that keeps `/llms.txt` and `/llms-full.txt` up to date, so AI models can read your site. |
-
-#### Zero-config CLIs
-
-You run one command and it tells you what's wrong in plain English. No setup, no dashboard, no API key.
-
-- [`why-is-this-slow`](https://github.com/workingmodel/why-is-this-slow): profiles a Node app and reports the bottleneck
-- [`who-ate-my-ram`](https://github.com/workingmodel/who-ate-my-ram): finds the Node process that is slowly leaking memory
-- [`what-is-this-package-actually-doing`](https://github.com/workingmodel/what-is-this-package-actually-doing): runs an npm package and shows its network calls, file writes and child processes
-- [`why-wont-this-install`](https://github.com/workingmodel/why-wont-this-install), [`why-is-this-failing-in-prod`](https://github.com/workingmodel/why-is-this-failing-in-prod), [`where-did-my-env-go`](https://github.com/workingmodel/where-did-my-env-go), [`who-changed-this`](https://github.com/workingmodel/who-changed-this)
 
 #### Starters
 
