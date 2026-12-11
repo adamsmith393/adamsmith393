@@ -8,7 +8,7 @@ I spent the first twelve years of my career at Toronto agencies including Sapien
 
 #### AI agents & MCP
 
-| | |
+| Project | What it does |
 |---|---|
 | **[agent-evals](https://github.com/workingmodel/agent-evals)** | Unit tests for Claude Code agents. It runs golden tasks headless and saves full traces, then scores each run with rule checks and an LLM-judge rubric. A regression against the baseline fails the build. Includes prompt-injection canary tests. `pipx install wm-agent-evals` |
 | **[create-mcp-server](https://github.com/workingmodel/create-mcp-server)** | Scaffolds a typed, tested MCP server in under a minute. Three templates, stdio or SSE, and Zod-inferred tool definitions. `npx @workingmodel/create-mcp-server my-server` |
