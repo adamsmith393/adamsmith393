@@ -24,4 +24,4 @@ I spent the first twelve years of my career at Toronto agencies including Sapien
 
 TypeScript · Python · Node · PHP · Next.js · React · Claude Code · MCP · AWS Lambda · Three.js / WebGL · GSAP
 
-[workingmodel.co](https://www.workingmodel.co) · [npm](https://www.npmjs.com/~working-model) · [PyPI](https://pypi.org/project/wm-agent-evals/) · [LinkedIn](https://www.linkedin.com/in/adamsmithprofile) · hi@workingmodel.co
+[workingmodel.co](https://www.workingmodel.co) · [npm](https://www.npmjs.com/package/figma-vector-mcp) · [PyPI](https://pypi.org/project/wm-agent-evals/) · [LinkedIn](https://www.linkedin.com/in/adamsmithprofile) · hi@workingmodel.co
