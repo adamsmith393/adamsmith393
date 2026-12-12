@@ -14,12 +14,12 @@ I spent the first fifteen years of my career at Toronto agencies including Sapie
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://adamsmith393.github.io/scrolltrigger-recipes/"><img src="assets/scrolltrigger-recipes.gif" alt="scrolltrigger-recipes demo: a pinned horizontal scroll of numbered panels" width="100%"></a><br>
+<a href="https://adamsmith393.github.io/scrolltrigger-recipes/"><img src="assets/scrolltrigger-recipes.gif" alt="scrolltrigger-recipes demo: a tour of all seven recipes" width="100%"></a><br>
 <b><a href="https://github.com/adamsmith393/scrolltrigger-recipes">scrolltrigger-recipes</a></b><br>
 ScrollTrigger patterns agencies actually ship, each with a reduced-motion fallback and a measured frame budget. <a href="https://adamsmith393.github.io/scrolltrigger-recipes/">Live demo</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://adamsmith393.github.io/hero-shader-pack/"><img src="assets/hero-shader-pack.gif" alt="hero-shader-pack demo: an animated halftone hero background" width="100%"></a><br>
+<a href="https://adamsmith393.github.io/hero-shader-pack/"><img src="assets/hero-shader-pack.gif" alt="hero-shader-pack demo: a tour of the five hero shaders" width="100%"></a><br>
 <b><a href="https://github.com/adamsmith393/hero-shader-pack">hero-shader-pack</a></b><br>
 Drop-in WebGL hero backgrounds that fall back to a static poster for reduced motion and slow devices. <a href="https://adamsmith393.github.io/hero-shader-pack/">Live demo</a>
 </td>
