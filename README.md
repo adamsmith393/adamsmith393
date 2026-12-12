@@ -4,7 +4,7 @@ Front-end and motion developer in Toronto. Agencies bring me the hard part of a 
 >
 > <a href="https://satellite-tracker.workingmodel.co"><img src="assets/satellite-tracker.gif" alt="Satellite Tracker: live satellites orbiting a 3D Earth" width="600"></a>
 >
-> 320 live satellites in 3D, with NORAD-standard orbital physics running in the browser. Three.js, WebGL, GLSL.
+> 500+ live satellites in 3D, with NORAD-standard orbital physics running in the browser. Three.js, WebGL, GLSL.
 
 Starters I build from: [WordPress base theme](https://github.com/workingmodel/wm-wordpress-base-theme) (Vite, TypeScript, Tailwind, GSAP) · [Next.js site starter](https://github.com/workingmodel/wm-site-starter). Client work is on [workingmodel.co](https://www.workingmodel.co), along with [how I work with agencies](https://www.workingmodel.co/#agencies).
 
