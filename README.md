@@ -33,6 +33,6 @@ Drop-in WebGL hero backgrounds that fall back to a static poster for reduced mot
 
 GSAP · Three.js / WebGL · TypeScript · React · Next.js · WordPress · PHP · Node · Python · Claude Code · MCP · AWS Lambda
 
-[workingmodel.co](https://www.workingmodel.co) · [npm](https://www.npmjs.com/~working-model) · [PyPI](https://pypi.org/project/wm-agent-evals/) · [LinkedIn](https://www.linkedin.com/in/adamsmithprofile)
+[workingmodel.co](https://www.workingmodel.co) · [npm](https://www.npmjs.com/~working-model) · [PyPI](https://pypi.org/project/wm-agent-evals/) · [LinkedIn](https://www.linkedin.com/in/adamsmith393/)
 
 Working on something and want a hand, or a second pair of eyes? hi@workingmodel.co
