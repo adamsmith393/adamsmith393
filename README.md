@@ -29,6 +29,12 @@ Drop-in WebGL hero backgrounds that fall back to a static poster for reduced mot
 </tr>
 </table>
 
+- **figma-vector-mcp:** Claude draws fully editable vectors in Figma. [→](https://github.com/workingmodel/figma-vector-mcp)
+- **agent-evals:** unit tests for Claude Code agents, with a regression gate. [→](https://github.com/workingmodel/agent-evals)
+- **create-mcp-server:** a typed, tested MCP server in one command. [→](https://github.com/workingmodel/create-mcp-server)
+- **mcp-migrate-0728:** checks a deployed MCP server against the 2026-07-28 spec, with a fix for every finding. [→](https://github.com/workingmodel/wm-mcp-migrate-0728)
+- **llms-file-generator:** keeps `/llms.txt` up to date on a WordPress site. [→](https://github.com/workingmodel/wm-wp-plugin-llms-file-generator)
+
 ---
 
 GSAP · Three.js / WebGL · TypeScript · React · Next.js · WordPress · PHP · Node · Python · Claude Code · MCP · AWS Lambda
