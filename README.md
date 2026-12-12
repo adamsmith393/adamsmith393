@@ -1,4 +1,4 @@
-I'm a front-end and motion developer in Toronto. A lot of my work is with agencies, usually white-label: the motion, WebGL and front-end parts of their sites. Most of it is under NDA, so it doesn't show up here.
+A lot of my work is with agencies, usually white-label: the motion, WebGL and front-end parts of their sites. Most of it is under NDA, so it doesn't show up here.
 
 > **Side project: [Satellite Tracker](https://satellite-tracker.workingmodel.co)**
 >
@@ -28,12 +28,6 @@ Drop-in WebGL hero backgrounds that fall back to a static poster for reduced mot
 </td>
 </tr>
 </table>
-
-- **[figma-vector-mcp](https://github.com/workingmodel/figma-vector-mcp):** Claude draws fully editable vectors in Figma. 58 tools.
-- **[agent-evals](https://github.com/workingmodel/agent-evals):** unit tests for Claude Code agents, with a regression gate. `pipx install wm-agent-evals`
-- **[create-mcp-server](https://github.com/workingmodel/create-mcp-server):** a typed, tested MCP server in one command. `npx @workingmodel/create-mcp-server my-server`
-- **[mcp-migrate-0728](https://github.com/workingmodel/wm-mcp-migrate-0728):** checks a deployed MCP server against the 2026-07-28 spec, with a fix for every finding.
-- **[llms-file-generator](https://github.com/workingmodel/wm-wp-plugin-llms-file-generator):** keeps `/llms.txt` up to date on a WordPress site.
 
 ---
 
