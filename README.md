@@ -1,6 +1,6 @@
-Front-end and motion developer in Toronto. Agencies bring me the hard part of a build (GSAP and ScrollTrigger motion, WebGL and Three.js, performance) and I ship it on their deadline, white-label, checked before their producers see it.
+I'm a front-end and motion developer in Toronto. A lot of my work is with agencies, usually white-label: the motion, WebGL and front-end parts of their sites. Most of it is under NDA, so it doesn't show up here.
 
-> **Featured build: [Satellite Tracker](https://satellite-tracker.workingmodel.co)**
+> **Side project: [Satellite Tracker](https://satellite-tracker.workingmodel.co)**
 >
 > <a href="https://satellite-tracker.workingmodel.co"><img src="assets/satellite-tracker.gif" alt="Satellite Tracker: live satellites orbiting a 3D Earth" width="600"></a>
 >
@@ -10,9 +10,9 @@ Starters I build from: [WordPress base theme](https://github.com/workingmodel/wm
 
 I spent the first fifteen years of my career at Toronto agencies including Sapient, Publicis, Jam3 and Leo Burnett, starting in front-end development and moving into leading technical teams and digital production. In 2014 I started [Working Model](https://www.workingmodel.co), and I've run it ever since, building across the stack: client sites and digital products, developer tools, and production AI systems.
 
-**Right now:** front-end and motion for agencies, and open-source tools for Claude Code and Figma. I test the AI tools I use the way I test a build.
-
 #### Open source
+
+These are open to contributions. If something breaks, open an issue. If you've made it better, send a pull request. If you're building MCP servers, testing agents or doing motion work on the web, I'd like to compare notes.
 
 <table>
 <tr>
@@ -39,4 +39,6 @@ Drop-in WebGL hero backgrounds that fall back to a static poster for reduced mot
 
 GSAP · Three.js / WebGL · TypeScript · React · Next.js · WordPress · PHP · Node · Python · Claude Code · MCP · AWS Lambda
 
-[workingmodel.co](https://www.workingmodel.co) · [npm](https://www.npmjs.com/~working-model) · [PyPI](https://pypi.org/project/wm-agent-evals/) · [LinkedIn](https://www.linkedin.com/in/adamsmithprofile) · hi@workingmodel.co
+[workingmodel.co](https://www.workingmodel.co) · [npm](https://www.npmjs.com/~working-model) · [PyPI](https://pypi.org/project/wm-agent-evals/) · [LinkedIn](https://www.linkedin.com/in/adamsmithprofile)
+
+Working on something and want a hand, or a second pair of eyes? hi@workingmodel.co
