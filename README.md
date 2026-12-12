@@ -1,6 +1,7 @@
 Front-end and motion developer in Toronto. Agencies bring me the hard part of a build (GSAP and ScrollTrigger motion, WebGL and Three.js, performance) and I ship it on their deadline, white-label, checked before their producers see it.
 
-**[Satellite Tracker](https://satellite-tracker.workingmodel.co):** 500+ live satellites in 3D, with NORAD-standard orbital physics running in the browser. Three.js, WebGL, GLSL.
+> **Featured build: [Satellite Tracker](https://satellite-tracker.workingmodel.co)**\
+> 500+ live satellites in 3D, with NORAD-standard orbital physics running in the browser. Three.js, WebGL, GLSL.
 
 Starters I build from: [WordPress base theme](https://github.com/workingmodel/wm-wordpress-base-theme) (Vite, TypeScript, Tailwind, GSAP) · [Next.js site starter](https://github.com/workingmodel/wm-site-starter). Client work is on [workingmodel.co](https://www.workingmodel.co), along with [how I work with agencies](https://www.workingmodel.co/#agencies).
 
