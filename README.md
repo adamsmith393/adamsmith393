@@ -11,6 +11,7 @@ I spent the first fifteen years of my career at Toronto agencies including Sapie
 #### Open source
 
 - **[scrolltrigger-recipes](https://github.com/adamsmith393/scrolltrigger-recipes):** ScrollTrigger patterns agencies actually ship, each with a reduced-motion fallback and a measured frame budget. [Live demo](https://adamsmith393.github.io/scrolltrigger-recipes/)
+- **[hero-shader-pack](https://github.com/adamsmith393/hero-shader-pack):** drop-in WebGL hero backgrounds that fall back to a static poster for reduced motion and slow devices. [Live demo](https://adamsmith393.github.io/hero-shader-pack/)
 - **[figma-vector-mcp](https://github.com/workingmodel/figma-vector-mcp):** Claude draws fully editable vectors in Figma. 58 tools.
 - **[agent-evals](https://github.com/workingmodel/agent-evals):** unit tests for Claude Code agents, with a regression gate. `pipx install wm-agent-evals`
 - **[create-mcp-server](https://github.com/workingmodel/create-mcp-server):** a typed, tested MCP server in one command. `npx @workingmodel/create-mcp-server my-server`
