@@ -1,4 +1,4 @@
-A lot of my work is with agencies, usually white-label: the motion, WebGL and front-end parts of their sites. Most of it is under NDA, so it doesn't show up here.
+Most of my work happens behind other people's logos. Agencies bring me in to get their builds done, and the NDAs keep it off this page. Below is what I make when nobody's asked.
 
 > **Side project: [Satellite Tracker](https://satellite-tracker.workingmodel.co)**
 >
