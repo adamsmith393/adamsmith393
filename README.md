@@ -1,4 +1,4 @@
-Most of my work happens behind other people's logos. Agencies bring me in to get their builds done, and the NDAs keep it off this page. Below is what I make when nobody's asked.
+I'm lucky to spend most of my days building for agencies I like working with. That work belongs to them, so it lives behind their logos, not here. Below are the things I make in between.
 
 > **Side project: [Satellite Tracker](https://satellite-tracker.workingmodel.co)**
 >
