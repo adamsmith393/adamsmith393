@@ -1,4 +1,4 @@
-I'm lucky to spend most of my days building for agencies I like working with. That work belongs to them, so it lives behind their logos, not here. Below are the things I make in between.
+I'm lucky to spend most of my days building for agencies I like working with. That work belongs to them, so it lives behind their logos, not here. Below are the things I make in between, and you're welcome to pitch in.
 
 > **Side project: [Satellite Tracker](https://satellite-tracker.workingmodel.co)**
 >
@@ -12,7 +12,7 @@ I spent the first fifteen years of my career at Toronto agencies including Sapie
 
 #### Open source
 
-These are open to contributions. If something breaks, open an issue. If you've made it better, send a pull request. If you're building MCP servers, testing agents or doing motion work on the web, I'd like to compare notes.
+If something breaks, open an issue. If you've made it better, send a pull request. If you're building MCP servers, testing agents or doing motion work on the web, I'd like to compare notes.
 
 <table>
 <tr>
