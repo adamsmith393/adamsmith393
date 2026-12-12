@@ -2,7 +2,7 @@ Front-end and motion developer in Toronto. Agencies bring me the hard part of a 
 
 **[Satellite Tracker](https://satellite-tracker.workingmodel.co):** 500+ live satellites in 3D, with NORAD-standard orbital physics running in the browser. Three.js, WebGL, GLSL.
 
-Starters I build from: [WordPress base theme](https://github.com/workingmodel/wm-wordpress-base-theme) (Vite, TypeScript, Tailwind, GSAP) · [Next.js site starter](https://github.com/workingmodel/wm-site-starter). Client work is on [workingmodel.co](https://www.workingmodel.co).
+Starters I build from: [WordPress base theme](https://github.com/workingmodel/wm-wordpress-base-theme) (Vite, TypeScript, Tailwind, GSAP) · [Next.js site starter](https://github.com/workingmodel/wm-site-starter). Client work is on [workingmodel.co](https://www.workingmodel.co), along with [how I work with agencies](https://www.workingmodel.co/#agencies).
 
 I spent the first twelve years of my career at Toronto agencies including Sapient, Publicis, Jam3 and Leo Burnett, starting in front-end development and moving into leading technical teams and digital production. In 2014 I started [Working Model](https://www.workingmodel.co), and I've run it ever since, building across the stack: client sites and digital products, developer tools, and production AI systems.
 
