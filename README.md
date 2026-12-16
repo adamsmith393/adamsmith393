@@ -19,12 +19,12 @@ If something breaks, open an issue. If you've made it better, send a pull reques
 <td width="50%" valign="top">
 <a href="https://adamsmith393.github.io/scrolltrigger-recipes/"><img src="assets/scrolltrigger-recipes-clip.gif" alt="scrolltrigger-recipes demo: image sequence, horizontal scroll, parallax layers, batch reveal and text wipe" width="100%"></a><br>
 <b><a href="https://github.com/adamsmith393/scrolltrigger-recipes">scrolltrigger-recipes</a></b><br>
-ScrollTrigger patterns agencies actually ship, each with a reduced-motion fallback and a measured frame budget. <a href="https://adamsmith393.github.io/scrolltrigger-recipes/">Live demo</a>
+ScrollTrigger patterns agencies actually ship, each with a reduced-motion fallback and a measured frame budget. <a href="https://adamsmith393.github.io/scrolltrigger-recipes/">Live demo</a> · <a href="https://codepen.io/adamsmith393/pen/vEmwPJJ">CodePen</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://adamsmith393.github.io/hero-shader-pack/"><img src="assets/hero-shader-pack-clip.gif" alt="hero-shader-pack demo: the noise grid running, then its still image after No WebGL is clicked" width="100%"></a><br>
 <b><a href="https://github.com/adamsmith393/hero-shader-pack">hero-shader-pack</a></b><br>
-Drop-in WebGL hero backgrounds that fall back to a static poster for reduced motion and slow devices. <a href="https://adamsmith393.github.io/hero-shader-pack/">Live demo</a>
+Drop-in WebGL hero backgrounds that fall back to a static poster for reduced motion and slow devices. <a href="https://adamsmith393.github.io/hero-shader-pack/">Live demo</a> · <a href="https://codepen.io/adamsmith393/pen/mymYoMq">CodePen</a>
 </td>
 </tr>
 </table>
