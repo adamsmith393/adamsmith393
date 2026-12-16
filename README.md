@@ -2,7 +2,7 @@ I'm lucky to spend most of my days building for agencies I like working with. Th
 
 > **Side project: [Satellite Tracker](https://satellite-tracker.workingmodel.co)**
 >
-> <a href="https://satellite-tracker.workingmodel.co"><img src="assets/satellite-tracker-clip.gif" alt="Satellite Tracker: searching for the ISS, flying to it over Egypt and opening its live panel" width="600"></a>
+> <a href="https://satellite-tracker.workingmodel.co"><img src="assets/satellite-tracker-fly-to.gif" alt="Satellite Tracker: searching for the ISS, flying to it over Egypt and opening its live panel" width="600"></a>
 >
 > 500+ live satellites in 3D, with NORAD-standard orbital physics running in the browser. Three.js, WebGL, GLSL.
 
